@@ -2,7 +2,7 @@ using System;
 
 void JulianToGregorian(double julianDay)
 {
-    Console.WriteLine($"Fecha juliana: {julianDay: F0}");
+    Console.WriteLine($"Fecha juliana: {julianDay:F0}");
 
     double J = julianDay + 0.5;
     int z = (int)Math.Floor(J);
@@ -28,7 +28,7 @@ void JulianToGregorian(double julianDay)
     int month = (E < 14) ? E - 1 : E - 13;
     int year = (month > 2) ? C - 4716 : C - 4715;
 
-    Console.WriteLine($"Fecha gregoriana: {day}/{month}/ {year}");
+    Console.WriteLine($"Fecha gregoriana: {day}/{month}/{year}");
 }
 
 
