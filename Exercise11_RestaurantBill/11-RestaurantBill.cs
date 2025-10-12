@@ -2,8 +2,12 @@ using System;
 
 double CalculateRestaurantBill(double subtotal, double taxPercentage, double tipPercentage, int numberOfDiners)
 {
-    throw new NotImplementedException();
+    double taxAnount = subtotal * taxPercentage;
+    double tipAcnount = subtotal * tipPercentage;
+    double total = subtotal + taxAnount + tipAcnount;
+    return total / numberOfDiners;
 }
+
 
 // Obtener argumentos de línea de comandos
 double subtotal = double.Parse(args.Length > 0 ? args[0] : "100,0");

@@ -2,7 +2,7 @@ using System;
 
 bool ThirdBitActiveAndPositive(int number)
 {
-    throw new NotImplementedException();
+    return (number & 4) != 0 && number > 0;
 }
 
 // Obtener argumentos de línea de comandos
