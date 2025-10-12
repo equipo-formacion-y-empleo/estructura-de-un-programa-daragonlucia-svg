@@ -2,7 +2,8 @@ using System;
 
 bool MultipleOf3Or5AndGreaterThan50(int number)
 {
-    throw new NotImplementedException();
+    // retorno true su es multiplo de 3 o multiplo de 5 y mayor que 50
+    return number % 3 == 0 || (number % 5 == 0 && number > 50);
 }
 
 // Obtener argumentos de línea de comandos

@@ -1,6 +1,7 @@
 string ShowMessage(string name)
 {
-    throw new NotImplementedException();
+    return $"Hello, {name}!";
+
 }
 
 Console.WriteLine(ShowMessage(args.Length > 0 ? args[0] : "Nombre1"));
